@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+
+
+    <bean id="i3" class="com.example.LaptopDealer.i3"></bean>
+    <bean id="i5" class="com.example.LaptopDealer.i5"></bean>
+    <bean id="i7" class="com.example.LaptopDealer.i7"></bean>
+
+
+
+    <bean id="dellwithi3" class="com.example.LaptopDealer.Dell">
+        <!--<constructor-arg ref="i3"></constructor-arg>-->
+        <property name="processor" ref="i3"></property>
+    </bean>
+    <bean id="dellwithi5" class="com.example.LaptopDealer.Dell">
+        <!--<constructor-arg ref="i5"></constructor-arg>-->
+        <property name="processor" ref="i5"></property>
+    </bean>
+    <bean id="dellwithi7" class="com.example.LaptopDealer.Dell">
+        <!--<constructor-arg ref="i7"></constructor-arg>-->
+        <property name="processor" ref="i7"></property>
+    </bean>
+
+
+
+    <bean id="lenovowithi3" class="com.example.LaptopDealer.Lenovo">
+        <!--<constructor-arg ref="i3"></constructor-arg>-->
+        <property name="processor" ref="i3"></property>
+    </bean>
+    <bean id="lenovowithi5" class="com.example.LaptopDealer.Lenovo">
+        <!--<constructor-arg ref="i5"></constructor-arg>-->
+        <property name="processor" ref="i5"></property>
+    </bean>
+    <bean id="lenovowithi7" class="com.example.LaptopDealer.Lenovo">
+        <!--<constructor-arg ref="i7"></constructor-arg>-->
+        <property name="processor" ref="i7"></property>
+    </bean>
+
+
+    <bean id="hpwithi3" class="com.example.LaptopDealer.Hp">
+        <!--<constructor-arg ref="i3"></constructor-arg>-->
+        <property name="processor" ref="i3"></property>
+    </bean>
+    <bean id="hpwithi5" class="com.example.LaptopDealer.Hp">
+        <!--<constructor-arg ref="i5"></constructor-arg>-->
+        <property name="processor" ref="i5"></property>
+    </bean>
+    <bean id="hpwithi7" class="com.example.LaptopDealer.Hp">
+        <!--<constructor-arg ref="i7"></constructor-arg>-->
+        <property name="processor" ref="i7"></property>
+    </bean>
+
+
+
+</beans>
